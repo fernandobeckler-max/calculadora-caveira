@@ -36,8 +36,10 @@ def menu():
         menu()
     elif escolha == '3':
         print('Recruta pediu para sair, encerrar!\n')
+        input('Pressione Enter para encerrar...')
     else:
         print('Opção errada, Seção Encerrada!\n')
         menu()
 
 menu()
+
